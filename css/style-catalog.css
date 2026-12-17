@@ -1,0 +1,198 @@
+.catalog-hero {
+    padding-block: 64px;
+    background-color: #ffffff;
+}
+
+.catalog-hero__container {
+    display: grid;
+    grid-template-rows: auto auto auto;
+    gap: 16px;
+    text-align: center;
+}
+
+.breadcrumbs {
+    font-family: 'Times New Roman', serif;
+    font-size: 20px;
+    color: #888888;
+    text-align: left;
+}
+
+.breadcrumbs a {
+    color: #888888;
+    transition: color 0.3s;
+}
+.breadcrumbs a:hover { color: #c9a227; }
+
+.catalog-hero__title {
+    font-size: 64px;
+    color: #1a2332;
+}
+
+.catalog-hero__subtitle {
+    font-family: 'Times New Roman', serif;
+    font-size: 20px;
+    color: #555555;
+}
+
+.catalog-filters {
+    padding-block: 24px;
+    background-color: #ffffff;
+}
+
+.catalog-filters__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    justify-items: center;
+}
+
+.catalog-search {
+    width: 100%;
+    max-width: 960px;
+    height: 64px;
+    padding: 0 24px;
+    border: 2px solid #c9a227;
+    border-radius: 8px;
+    font-family: 'Times New Roman', serif;
+    font-size: 20px;
+    color: #1a2332;
+    background-color: #ffffff;
+}
+
+.catalog-search::placeholder {
+    color: #888888;
+}
+
+.catalog-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;
+}
+
+.catalog-tag {
+    padding: 12px 24px;
+    border: 2px solid #c9a227;
+    border-radius: 8px;
+    background-color: transparent;
+    font-family: 'Times New Roman', serif;
+    font-size: 20px;
+    color: #c9a227;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.catalog-tag:hover,
+.catalog-tag--active {
+    background-color: #c9a227;
+    color: #ffffff;
+}
+
+.catalog {
+    padding-block: 48px;
+    background-color: #ffffff;
+}
+
+.catalog__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 320px));
+    gap: 24px;
+    justify-content: center;
+}
+
+.catalog-card {
+    display: grid;
+    grid-template-rows: auto auto 1fr auto auto;
+    gap: 16px;
+    padding: 24px;
+    border: 2px solid #c9a227;
+    border-radius: 8px;
+    background-color: #ffffff;
+    text-align: center;
+    height: 100%; 
+}
+
+.catalog-card__text {
+    font-family: 'Times New Roman', serif;
+    font-size: 20px;
+    color: #555555;
+    margin: 0;
+}
+
+.catalog-card__image {
+    width: 100%;
+    height: 200px;
+    background-color: #F5F0E8;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.catalog-card__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.catalog-card__image--placeholder {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px dashed #c9a227;
+    color: #c9a227;
+    font-size: 24px;
+    font-weight: 600;
+}
+.catalog-card__image--placeholder::before {
+    content: "Плейсхолдер";
+}
+
+.catalog-card__title {
+    font-size: 32px;
+    color: #1a2332;
+}
+
+.catalog-card__text {
+    font-family: 'Times New Roman', serif;
+    font-size: 20px;
+    color: #555555;
+    margin: 0;
+}
+
+.catalog-card__meta {
+    font-family: 'Times New Roman', serif;
+    font-size: 20px;
+    color: #c9a227;
+}
+
+.catalog-card__btn {
+    width: 100%;
+    height: 56px;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.catalog__more {
+    display: flex;
+    justify-content: center;
+    margin-top: 48px;
+}
+
+.footer__container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.footer__col--brand {
+
+    flex: 1 1 300px;
+}
+
+.footer__col--nav,
+.footer__col--contacts {
+    flex: 0 1 auto;
+}

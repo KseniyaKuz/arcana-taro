@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Аркана — Таро как искусство</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600&family=Lora:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="logo">АРКАНА</a>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="#how" class="nav__link">Карта дня</a></li>
+                    <li><a href="#spreads" class="nav__link">Расклады</a></li>
+                    <li><a href="#pricing" class="nav__link">Тарифы</a></li>
+                    <li><a href="#reviews" class="nav__link">Отзывы</a></li>
+                </ul>
+            </nav>
+            <a href="#" class="btn btn--primary header__btn" data-modal="subscribe">Подписаться</a>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero" id="hero">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <h1 class="hero__title">Таро как искусство</h1>
+                    <p class="hero__subtitle">Бесплатно, без регистрации</p>
+                    <div class="hero__actions">
+                        <a href="#" class="btn btn--primary">Получить карту дня</a>
+                        <a href="#spreads" class="btn btn--secondary">Выбрать расклад</a>
+                    </div>
+                </div>
+                <div class="hero__media">
+                    <div class="hero__image">
+                        <img src="img/card-back.png" alt="Рубашка карты Таро" onerror="this.style.display='none'; this.parentNode.classList.add('hero__image--placeholder');">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="how" id="how">
+            <div class="container">
+                <h2 class="section__title section__title--light">Как это работает?</h2>
+                <div class="how__grid">
+                    <div class="how__item">
+                        <div class="how__icon">1</div>
+                        <h3 class="how__subtitle">Получите карту дня</h3>
+                        <p class="how__text">Нажмите на карту — и узнайте, что приготовил вам сегодняшний день. Одна карта, одно послание, раз в 24 часа. Бесплатно и без регистрации.</p>
+                    </div>
+                    <div class="how__item">
+                        <div class="how__icon">2</div>
+                        <h3 class="how__subtitle">Изучите значение</h3>
+                        <p class="how__text">Каждая карта открывает своё значение: ключевые слова, общий смысл и совет на день. Коротко, ясно и без лишней мистики.</p>
+                    </div>
+                    <div class="how__item">
+                        <div class="how__icon">3</div>
+                        <h3 class="how__subtitle">Откройте расклады</h3>
+                        <p class="how__text">Хотите больше? Попробуйте расклад на любовь, карьеру или ситуацию. Три карты — три ответа на ваш вопрос.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="spreads" id="spreads">
+            <div class="container">
+                <h2 class="section__title section__title--light">Виды раскладов</h2>
+                <div class="spreads__grid">
+                    <article class="card">
+                        <div class="card__image">
+                            <img src="img/raskladik.png" alt="Расклад Да / Нет" onerror="this.style.display='none'; this.parentNode.classList.add('card__image--placeholder');">
+                        </div>
+                        <h3 class="card__title card__title--light">Да / Нет</h3>
+                        <p class="card__text card__text--light">Один вопрос — один ответ. Карта подскажет, стоит ли двигаться в выбранном направлении. Быстро и без лишних раздумий.</p>
+                        <a href="catalog.html" class="btn btn--primary card__btn">Подробнее</a>
+                    </article>
+                    <article class="card">
+                        <div class="card__image">
+                            <img src="img/raskladik.png" alt="Расклад 3 карты" onerror="this.style.display='none'; this.parentNode.classList.add('card__image--placeholder');">
+                        </div>
+                        <h3 class="card__title card__title--light">3 карты</h3>
+                        <p class="card__text card__text--light">Классический расклад на ситуацию. Три карты покажут вас, обстоятельства и возможный исход. Подходит для любого вопроса.</p>
+                        <a href="catalog.html" class="btn btn--primary card__btn">Подробнее</a>
+                    </article>
+                    <article class="card">
+                        <div class="card__image">
+                            <img src="img/raskladik.png" alt="Кельтский крест" onerror="this.style.display='none'; this.parentNode.classList.add('card__image--placeholder');">
+                        </div>
+                        <h3 class="card__title card__title--light">Кельтский крест</h3>
+                        <p class="card__text card__text--light">Глубокий расклад на 10 карт. Раскрывает прошлое, настоящее и будущее, помогает увидеть ситуацию целиком. Только по подписке.</p>
+                        <a href="catalog.html" class="btn btn--primary card__btn">Подробнее</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="pricing" id="pricing">
+            <div class="container">
+                <h2 class="section__title">Тарифы подписок</h2>
+                <div class="pricing__grid">
+                    <article class="price-card">
+                        <h3 class="price-card__title">Маленькая ведьма</h3>
+                        <p class="price-card__price">299 ₽ / месяц</p>
+                        <ul class="price-card__list">
+                            <li>Карта дня на email</li>
+                            <li>Расклады «Да/Нет» и «3 карты»</li>
+                            <li>История раскладов</li>
+                            <li>Отмена в любой момент</li>
+                        </ul>
+                        <a href="pricing.html" class="btn btn--primary price-card__btn">Оформить</a>
+                    </article>
+                    <article class="price-card">
+                        <h3 class="price-card__title">Опытная ведьма</h3>
+                        <p class="price-card__price">599 ₽ / месяц</p>
+                        <ul class="price-card__list">
+                            <li>Всё из «Маленькой ведьмы»</li>
+                            <li>«Кельтский крест» без ограничений</li>
+                            <li>Расширенные толкования</li>
+                            <li>Выбор стиля колоды</li>
+                        </ul>
+                        <a href="pricing.html" class="btn btn--primary price-card__btn">Оформить</a>
+                    </article>
+                    <article class="price-card">
+                        <h3 class="price-card__title">Верховная жрица</h3>
+                        <p class="price-card__price">999 ₽ / месяц</p>
+                        <ul class="price-card__list">
+                            <li>Всё из «Опытной ведьмы»</li>
+                            <li>Ежедневный астропрогноз</li>
+                            <li>Персональные рекомендации</li>
+                            <li>Приоритетная поддержка</li>
+                        </ul>
+                        <a href="pricing.html" class="btn btn--primary price-card__btn">Оформить</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="subscribe" id="subscribe">
+            <div class="container subscribe__container">
+                <div class="subscribe__content">
+                    <h2 class="subscribe__title">Получайте карту дня на email</h2>
+                    <p class="subscribe__subtitle">Одна карта с толкованием каждый день</p>
+                </div>
+                <form class="subscribe__form" action="#" method="post" onsubmit="event.preventDefault();">
+                    <input class="subscribe__input" type="text" name="name" placeholder="Имя" required>
+                    <input class="subscribe__input" type="email" name="email" placeholder="Email" required>
+                    <button class="btn btn--primary subscribe__btn" type="submit">Подписаться</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="reviews" id="reviews">
+            <div class="container">
+                <h2 class="section__title">Отзывы</h2>
+                <div class="reviews__carousel" id="reviewsCarousel">
+                    <div class="reviews__slide reviews__slide--active">
+                        <div class="reviews__grid">
+                            <div class="review">
+                                <div class="review__avatar">А</div>
+                                <p class="review__text">«Начинаю утро с картой дня. Это как стакан воды — ритуал, который бодрит на день. И всё это в такой красивой обёртке!»</p>
+                                <p class="review__name">Алиса Кошка</p>
+                            </div>
+                            <div class="review">
+                                <div class="review__avatar">М</div>
+                                <p class="review__text">«Долго искала сервис, где можно и карту дня получить, и полноценный расклад сделать. Тут всё в одном месте, без лишних приложений.»</p>
+                                <p class="review__name">Наталья Вишня</p>
+                            </div>
+                            <div class="review">
+                                <div class="review__avatar">И</div>
+                                <p class="review__text">«Скептически относился к таро, но подкупило то, что карта дня бесплатная. Теперь иногда захожу за советом.»</p>
+                                <p class="review__name">Игорь Колдун</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="reviews__slide">
+                        <div class="reviews__grid">
+                            <div class="review">
+                                <div class="review__avatar">К</div>
+                                <p class="review__text">«Все идеально, теперь мужчины меня боятся.»</p>
+                                <p class="review__name">Ксения Жрица</p>
+                            </div>
+                            <div class="review">
+                                <div class="review__avatar">О</div>
+                                <p class="review__text">«Стиль сайта подходит мне, люблю винтаж и золото.»</p>
+                                <p class="review__name">Олег Медиум</p>
+                            </div>
+                            <div class="review">
+                                <div class="review__avatar">А</div>
+                                <p class="review__text">«Нет лучше сайта для поднятия настроения! Благодарю и принимаю расклад на мою театральную карьеру, верю, что все сбудется.»</p>
+                                <p class="review__name">Александра Звезда</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="reviews__slide">
+                        <div class="reviews__grid">
+                            <div class="review">
+                                <div class="review__avatar">М</div>
+                                <p class="review__text">«Бокал красного, расклад на любовь и мой вечер стал лучше!»</p>
+                                <p class="review__name">Мария Императрица</p>
+                            </div>
+                            <div class="review">
+                                <div class="review__avatar">Н</div>
+                                <p class="review__text">«Короч мне нраица все хорашо.»</p>
+                                <p class="review__name">Ника Клубника</p>
+                            </div>
+                            <div class="review">
+                                <div class="review__avatar">Л</div>
+                                <p class="review__text">«Карта дня каждый день на этом сайте успокоила мою тревожность. В моей жизни наконец-то наступила белая полоса!»</p>
+                                <p class="review__name">Любовь Мир</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="reviews__dots">
+                    <button class="reviews__dot reviews__dot--active" data-slide="0"></button>
+                    <button class="reviews__dot" data-slide="1"></button>
+                    <button class="reviews__dot" data-slide="2"></button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__col footer__col--brand">
+                <p class="footer__logo">АРКАНА</p>
+                <p class="footer__copy">Подпишитесь и получайте карту дня<br>на почту каждый день</p>
+            </div>
+            <div class="footer__col footer__col--nav">
+                <h3 class="footer__head">Навигация</h3>
+                <ul class="footer__list">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Расклады</a></li>
+                    <li><a href="#pricing">Тарифы</a></li>
+                    <li><a href="#reviews">Отзывы</a></li>
+                </ul>
+            </div>
+            <div class="footer__col footer__col--contacts">
+                <h3 class="footer__head">Контакты</h3>
+                <div class="footer__socials">
+                    <a href="#" class="footer__social">TG</a>
+                    <a href="#" class="footer__social">VK</a>
+                    <a href="#" class="footer__social">@</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal" id="modal-subscribe">
+        <div class="modal__overlay" data-close></div>
+        <div class="modal__window">
+            <button class="modal__close" data-close>&times;</button>
+            <h2 class="modal__title">Получите расклад</h2>
+            <p class="modal__subtitle">Подпишитесь на рассылку</p>
+            <form class="modal__form" action="#" method="post" onsubmit="event.preventDefault();">
+                <input class="modal__input" type="text" name="name" placeholder="Введите имя *" required>
+                <input class="modal__input" type="email" name="email" placeholder="Введите email *" required>
+                <button class="btn btn--primary modal__btn" type="submit">Подписаться</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-tariff">
+        <div class="modal__overlay" data-close></div>
+        <div class="modal__window modal__window--wide">
+            <button class="modal__close" data-close>&times;</button>
+            <h2 class="modal__title">Выберите тариф</h2>
+            <p class="modal__subtitle">Откройте новые возможности</p>
+            <div class="modal__tariffs">
+                <ul class="modal__tariff-list">
+                    <li>Карта дня на email</li>
+                    <li>Расклады «Да/Нет» и «3 карты»</li>
+                    <li>История раскладов</li>
+                    <li>Отмена в любой момент</li>
+                </ul>
+                <ul class="modal__tariff-list">
+                    <li>Всё из «Маленькой ведьмы»</li>
+                    <li>«Кельтский крест» без ограничений</li>
+                    <li>Расширенные толкования</li>
+                    <li>Выбор стиля колоды</li>
+                </ul>
+                <ul class="modal__tariff-list">
+                    <li>Всё из «Опытной ведьмы»</li>
+                    <li>Ежедневный астропрогноз</li>
+                    <li>Персональные рекомендации</li>
+                    <li>Приоритетная поддержка</li>
+                </ul>
+            </div>
+            <div class="modal__tariff-buttons">
+                <button class="btn btn--secondary modal__tariff-btn">Маленькая ведьма</button>
+                <button class="btn btn--secondary modal__tariff-btn">Опытная ведьма</button>
+                <button class="btn btn--secondary modal__tariff-btn">Верховная жрица</button>
+            </div>
+            <p class="modal__note">Введите адрес почты для электронного чека</p>
+            <input class="modal__input" type="email" placeholder="Введите email *" required>
+            <button class="btn btn--primary modal__btn">Перейти на страницу оплаты</button>
+        </div>
+    </div>
+
+    <div class="toast" id="toast">
+        <div class="toast__content">
+            <span class="toast__text">Вы успешно подписаны!</span>
+            <button class="toast__close" data-close-toast>&times;</button>
+        </div>
+    </div>
+
+	<script src="js/script-index.js"></script>
+
+</body>
+</html>

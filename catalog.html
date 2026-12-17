@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Аркана — Расклады</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style-catalog.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;600&family=Lora:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+</head>
+<body class="catalog-page">
+
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="logo">АРКАНА</a>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html#how" class="nav__link">Карта дня</a></li>
+                    <li><a href="catalog.html" class="nav__link">Расклады</a></li>
+                    <li><a href="index.html#pricing" class="nav__link">Тарифы</a></li>
+                    <li><a href="index.html#reviews" class="nav__link">Отзывы</a></li>
+                </ul>
+            </nav>
+            <a href="index.html" class="btn btn--primary header__btn">Подписаться</a>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="catalog-hero">
+            <div class="container catalog-hero__container">
+                <nav class="breadcrumbs">
+                    <a href="index.html">Главная</a> / <span>Расклады</span>
+                </nav>
+                <h1 class="catalog-hero__title">Расклады</h1>
+                <p class="catalog-hero__subtitle">Выберите расклад для своей ситуации</p>
+            </div>
+        </section>
+
+        <div class="catalog-filters">
+            <div class="container">
+                <div class="catalog-filters__grid">
+                    <input class="catalog-search" type="search" placeholder="Поиск расклада по названию" id="catalogSearch">
+                    <div class="catalog-tags" id="catalogTags">
+                        <button class="catalog-tag catalog-tag--active" data-filter="all">Все</button>
+                        <button class="catalog-tag" data-filter="love">Любовь</button>
+                        <button class="catalog-tag" data-filter="career">Карьера</button>
+                        <button class="catalog-tag" data-filter="health">Здоровье</button>
+                        <button class="catalog-tag" data-filter="finance">Финансы</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="catalog">
+            <div class="container">
+                <div class="catalog__grid" id="catalogGrid">
+                    <article class="catalog-card" data-category="love">
+                        <div class="catalog-card__image">
+                            <img src="img/raskladik.png" alt="Расклад на любовь" onerror="this.style.display='none'; this.parentNode.classList.add('catalog-card__image--placeholder');">
+                        </div>
+                        <h2 class="catalog-card__title">Расклад на любовь</h2>
+                        <p class="catalog-card__text">Узнайте, что вас ждет в отношениях...</p>
+                        <p class="catalog-card__meta">3 карты · Бесплатно</p>
+                        <a href="#" class="btn btn--primary catalog-card__btn">Получить</a>
+                    </article>
+
+                    <article class="catalog-card" data-category="all">
+                        <div class="catalog-card__image">
+                            <img src="img/raskladik.png" alt="Расклад Да / Нет" onerror="this.style.display='none'; this.parentNode.classList.add('catalog-card__image--placeholder');">
+                        </div>
+                        <h2 class="catalog-card__title">Да / Нет</h2>
+                        <p class="catalog-card__text">Узнайте ответ на свой вопрос...</p>
+                        <p class="catalog-card__meta">1 карта · Бесплатно</p>
+                        <a href="#" class="btn btn--primary catalog-card__btn">Получить</a>
+                    </article>
+
+                    <article class="catalog-card" data-category="all">
+                        <div class="catalog-card__image">
+                            <img src="img/raskladik.png" alt="Расклад на ситуацию" onerror="this.style.display='none'; this.parentNode.classList.add('catalog-card__image--placeholder');">
+                        </div>
+                        <h2 class="catalog-card__title">Расклад на ситуацию</h2>
+                        <p class="catalog-card__text">Узнайте, что вас ждет в вашей ситуации...</p>
+                        <p class="catalog-card__meta">3 карты · Бесплатно</p>
+                        <a href="#" class="btn btn--primary catalog-card__btn">Получить</a>
+                    </article>
+
+                    <article class="catalog-card" data-category="all">
+                        <div class="catalog-card__image">
+                            <img src="img/raskladik.png" alt="Кельтский крест" onerror="this.style.display='none'; this.parentNode.classList.add('catalog-card__image--placeholder');">
+                        </div>
+                        <h2 class="catalog-card__title">Кельтский крест</h2>
+                        <p class="catalog-card__text">Узнайте предназначение на жизнь...</p>
+                        <p class="catalog-card__meta">10 карт · По подписке</p>
+                        <a href="#" class="btn btn--secondary catalog-card__btn">Подробнее</a>
+                    </article>
+
+                    <article class="catalog-card" data-category="career">
+                        <div class="catalog-card__image">
+                            <img src="img/raskladik.png" alt="Расклад на карьеру" onerror="this.style.display='none'; this.parentNode.classList.add('catalog-card__image--placeholder');">
+                        </div>
+                        <h2 class="catalog-card__title">Расклад на карьеру</h2>
+                        <p class="catalog-card__text">Узнайте, что вас ждет в вашей карьере...</p>
+                        <p class="catalog-card__meta">3 карты · По подписке</p>
+                        <a href="#" class="btn btn--secondary catalog-card__btn">Подробнее</a>
+                    </article>
+
+                    <article class="catalog-card" data-category="all">
+                        <div class="catalog-card__image">
+                            <img src="img/raskladik.png" alt="Расклад на год" onerror="this.style.display='none'; this.parentNode.classList.add('catalog-card__image--placeholder');">
+                        </div>
+                        <h2 class="catalog-card__title">Расклад на год</h2>
+                        <p class="catalog-card__text">Узнайте, что вас ждет в вашей ситуации...</p>
+                        <p class="catalog-card__meta">9 карт · По подписке</p>
+                        <a href="#" class="btn btn--secondary catalog-card__btn">Подробнее</a>
+                    </article>
+
+                    <article class="catalog-card catalog-card--hidden" data-category="health">
+                        <div class="catalog-card__image">
+                            <img src="img/raskladik.png" alt="Расклад на здоровье" onerror="this.style.display='none'; this.parentNode.classList.add('catalog-card__image--placeholder');">
+                        </div>
+                        <h2 class="catalog-card__title">Расклад на здоровье</h2>
+                        <p class="catalog-card__text">Узнайте, как ваше здоровье...</p>
+                        <p class="catalog-card__meta">3 карты · По подписке</p>
+                        <a href="#" class="btn btn--secondary catalog-card__btn">Подробнее</a>
+                    </article>
+
+                    <article class="catalog-card catalog-card--hidden" data-category="finance">
+                        <div class="catalog-card__image">
+                            <img src="img/raskladik.png" alt="Расклад на финансы" onerror="this.style.display='none'; this.parentNode.classList.add('catalog-card__image--placeholder');">
+                        </div>
+                        <h2 class="catalog-card__title">Расклад на финансы</h2>
+                        <p class="catalog-card__text">Узнайте, что вас ждет в сфере финансов...</p>
+                        <p class="catalog-card__meta">3 карты · По подписке</p>
+                        <a href="#" class="btn btn--secondary catalog-card__btn">Подробнее</a>
+                    </article>
+
+                    <article class="catalog-card catalog-card--hidden" data-category="all">
+                        <div class="catalog-card__image">
+                            <img src="img/raskladik.png" alt="Выбор пути" onerror="this.style.display='none'; this.parentNode.classList.add('catalog-card__image--placeholder');">
+                        </div>
+                        <h2 class="catalog-card__title">Выбор пути</h2>
+                        <p class="catalog-card__text">Узнайте, что вас ждет на пути...</p>
+                        <p class="catalog-card__meta">5 карт · По подписке</p>
+                        <a href="#" class="btn btn--secondary catalog-card__btn">Подробнее</a>
+                    </article>
+
+                    <article class="catalog-card catalog-card--hidden" data-category="all">
+                        <div class="catalog-card__image">
+                            <img src="img/raskladik.png" alt="Тайны прошлого" onerror="this.style.display='none'; this.parentNode.classList.add('catalog-card__image--placeholder');">
+                        </div>
+                        <h2 class="catalog-card__title">Тайны прошлого</h2>
+                        <p class="catalog-card__text">Узнайте ваше прошлое...</p>
+                        <p class="catalog-card__meta">4 карты · По подписке</p>
+                        <a href="#" class="btn btn--secondary catalog-card__btn">Подробнее</a>
+                    </article>
+
+                    <article class="catalog-card catalog-card--hidden" data-category="all">
+                        <div class="catalog-card__image">
+                            <img src="img/raskladik.png" alt="Колесо года" onerror="this.style.display='none'; this.parentNode.classList.add('catalog-card__image--placeholder');">
+                        </div>
+                        <h2 class="catalog-card__title">Колесо года</h2>
+                        <p class="catalog-card__text">Узнайте личный прогноз на 12 месяцев...</p>
+                        <p class="catalog-card__meta">12 карт · По подписке</p>
+                        <a href="#" class="btn btn--secondary catalog-card__btn">Подробнее</a>
+                    </article>
+
+                    <article class="catalog-card catalog-card--hidden" data-category="all">
+                        <div class="catalog-card__image">
+                            <img src="img/raskladik.png" alt="Зеркало души" onerror="this.style.display='none'; this.parentNode.classList.add('catalog-card__image--placeholder');">
+                        </div>
+                        <h2 class="catalog-card__title">Зеркало души</h2>
+                        <p class="catalog-card__text">Узнайте новое о себе...</p>
+                        <p class="catalog-card__meta">7 карт · По подписке</p>
+                        <a href="#" class="btn btn--secondary catalog-card__btn">Подробнее</a>
+                    </article>
+                </div>
+
+                <div class="catalog__more">
+                    <button class="btn btn--secondary" id="catalogMoreBtn">Показать ещё</button>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__col footer__col--brand">
+                <p class="footer__logo">АРКАНА</p>
+                <p class="footer__copy">Подпишитесь и получайте карту дня<br>на почту каждый день</p>
+            </div>
+            <div class="footer__col footer__col--nav">
+                <h3 class="footer__head">Навигация</h3>
+                <ul class="footer__list">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Расклады</a></li>
+                    <li><a href="index.html#pricing">Тарифы</a></li>
+                    <li><a href="index.html#reviews">Отзывы</a></li>
+                </ul>
+            </div>
+            <div class="footer__col footer__col--contacts">
+                <h3 class="footer__head">Контакты</h3>
+                <div class="footer__socials">
+                    <a href="#" class="footer__social">TG</a>
+                    <a href="#" class="footer__social">VK</a>
+                    <a href="#" class="footer__social">@</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
